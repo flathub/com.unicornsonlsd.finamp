@@ -44,14 +44,14 @@ modules:
       - type: archive
         only-arches:
           - x86_64
-        url: https://github.com/UnicornsOnLSD/finamp/releases/download/1.0.2/finamp-1.0.2-linux-x64.tar.gz
-        sha256: de9e5fc0e80ca0dc7d8688b4ca96a42b801d242d0a1ab8ad142dd1fb68166f43
+        url: https://github.com/UnicornsOnLSD/finamp/releases/download/1.1.0/finamp-1.1.0-linux-x64.tar.gz
+        sha256: 4dfbb96f5ecc748c76ca0c84a83d2fef3e64f3635663269d86bf62334216e0e3
         strip-components: 0
       - type: archive
         only-arches:
           - aarch64
-        url: https://github.com/UnicornsOnLSD/finamp/releases/download/1.0.2/finamp-1.0.2-linux-arm64.tar.gz
-        sha256: 05f488d204125a7423c1a1549eafb04523898e54b8ef203c2c01816e1779ad0e
+        url: https://github.com/UnicornsOnLSD/finamp/releases/download/1.1.0/finamp-1.1.0-linux-arm64.tar.gz
+        sha256: 2d0da6d8861c85c8f74959d4084d2f16dc35db6c1c680f93af87abe73a3a90dc
         strip-components: 0
       - type: file
         url: https://raw.githubusercontent.com/jmshrv/finamp/dac612650747e832e28690eb639faaff02f242c5/assets/icon/icon_foreground_square.svg
